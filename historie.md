@@ -55,3 +55,12 @@
 | 2026-11-20 | Die Ringe der Macht, Staffel 3 | Neue Staffeln | läuft, Blöcke |
 | 2026-11-20 | The Devil's Hour, Staffel 3 | Überraschung | unsicher, Start 4.12.? nur eine Quelle |
 | 2026-11-20 | Percy Jackson, Staffel 3 | Info | Start 20.11. (Disney+) |
+| 2026-11-27 | Frisco King | Passt zu dir | vorgeschlagen, Paramount+, Start 18.12. |
+| 2026-11-27 | The Devil's Hour, Staffel 3 | Passt zu dir | Start 4.12. (Prime Video), jetzt mehrere Quellen |
+| 2026-11-27 | Blade Runner 2099 | Passt zu dir | läuft seit 25.11., noch keine Kritiken |
+| 2026-11-27 | Trinity | Passt zu dir | Start 1.12. (Netflix), erneut erwähnt |
+| 2026-11-27 | Tulsa King, Staffel 4 | Neue Staffeln | Finale 18.12., S5 ohne Termin |
+| 2026-11-27 | Star Trek: Starfleet Academy, Staffel 2 | Ausblick | März 2027, finale Staffel |
+| 2026-11-27 | Reacher, Staffel 5 | Ausblick | kein Termin, S6 bestellt |
+| 2026-11-27 | Foundation, Staffel 4 | Ausblick | kein Termin, vermutlich 2027 |
+| 2026-11-27 | Who the hell is Hamish? / Bad Monkey S2 | Passt zu dir | knapp durchgefallen, nicht aufgenommen |
