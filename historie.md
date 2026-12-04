@@ -64,3 +64,13 @@
 | 2026-11-27 | Reacher, Staffel 5 | Ausblick | kein Termin, S6 bestellt |
 | 2026-11-27 | Foundation, Staffel 4 | Ausblick | kein Termin, vermutlich 2027 |
 | 2026-11-27 | Who the hell is Hamish? / Bad Monkey S2 | Passt zu dir | knapp durchgefallen, nicht aufgenommen |
+| 2026-12-04 | Harry Potter, Staffel 1 | Passt zu dir | Start 25.12. 9 Uhr (HBO Max, hast du nicht) |
+| 2026-12-04 | Smillas Gespür für Schnee | Passt zu dir | ARD-Mediathek ab 11.12. |
+| 2026-12-04 | Hamilton – Undercover in Stockholm, Staffel 2 | Passt zu dir | ZDFmediathek ab 5.12. |
+| 2026-12-04 | Die Åre-Morde, Staffel 2 | Überraschung | Netflix 20.12., wenig Details |
+| 2026-12-04 | Im Namen der Anderen | Überraschung | Netflix 11.12., wenig Details, unsicher |
+| 2026-12-04 | Blade Runner 2099 | Nachgeholt | Kritiken überwiegend positiv, gemischt |
+| 2026-12-04 | The Devil's Hour, Staffel 3 | Nachgeholt | Start heute 4.12. |
+| 2026-12-04 | Tulsa King S4 / Frisco King | Neue Staffeln | unverändert, 18.12. |
+| 2026-12-04 | Navy CIS: New York, Alex Rider S2, Charité 1831 | Nachtrag | knapp durchgefallen, nicht aufgenommen |
+| 2026-12-04 | Ahsoka S2 / Oswald | Ausblick | 2027 / 17.2.2027 (unsicher, ob Star Wars) |
