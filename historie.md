@@ -74,3 +74,10 @@
 | 2026-12-04 | Tulsa King S4 / Frisco King | Neue Staffeln | unverändert, 18.12. |
 | 2026-12-04 | Navy CIS: New York, Alex Rider S2, Charité 1831 | Nachtrag | knapp durchgefallen, nicht aufgenommen |
 | 2026-12-04 | Ahsoka S2 / Oswald | Ausblick | 2027 / 17.2.2027 (unsicher, ob Star Wars) |
+| 2026-12-11 | Neuromancer | Passt zu dir | Apple TV, Start 22.1.2027 |
+| 2026-12-11 | 3 Body Problem, Staffel 2 | Passt zu dir | Netflix, 14.1.2027 (von 2026 verschoben) |
+| 2026-12-11 | Smillas Gespür für Schnee | Passt zu dir | läuft ab 11.12. (ARD-Mediathek), erneut erwähnt |
+| 2026-12-11 | Ahsoka, Staffel 2 | Neue Staffeln | Termin jetzt 20.1.2027 (Disney+) |
+| 2026-12-11 | Tulsa King S4 / Frisco King | Neue Staffeln | unverändert, 18.12. |
+| 2026-12-11 | The Witcher S5 / Reacher S5 / Foundation S4 | Ausblick | kein Termin |
+| 2026-12-11 | The Murder of JonBenét Ramsey | Überraschung | knapp durchgefallen, Termin widersprüchlich |
