@@ -81,3 +81,9 @@
 | 2026-12-11 | Tulsa King S4 / Frisco King | Neue Staffeln | unverändert, 18.12. |
 | 2026-12-11 | The Witcher S5 / Reacher S5 / Foundation S4 | Ausblick | kein Termin |
 | 2026-12-11 | The Murder of JonBenét Ramsey | Überraschung | knapp durchgefallen, Termin widersprüchlich |
+| 2026-12-18 | Bloodaxe | Passt zu dir | Prime Video, Start 20.1.2027 |
+| 2026-12-18 | Blue Eye Samurai, Staffel 2 | Überraschung | Netflix, 19.1.2027 |
+| 2026-12-18 | Tulsa King S4 / Frisco King | Neue Staffeln | Finale 18.12.; Frisco-King-Start nur teils belegt |
+| 2026-12-18 | Die Åre-Morde, Staffel 2 | Hinweis | Termin widersprüchlich: 20.12. vs. 27.12. (Sortiraparis) |
+| 2026-12-18 | Foundation S4 | Ausblick | weiter kein Termin, 2027 spekuliert |
+| 2026-12-18 | Westend Girl | Passt zu dir | knapp durchgefallen, nicht aufgenommen |
