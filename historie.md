@@ -87,3 +87,10 @@
 | 2026-12-18 | Die Åre-Morde, Staffel 2 | Hinweis | Termin widersprüchlich: 20.12. vs. 27.12. (Sortiraparis) |
 | 2026-12-18 | Foundation S4 | Ausblick | weiter kein Termin, 2027 spekuliert |
 | 2026-12-18 | Westend Girl | Passt zu dir | knapp durchgefallen, nicht aufgenommen |
+| 2026-12-25 | Mayor of Kingstown, Staffel 5 | Passt zu dir | Paramount+, Start 15.1.2027, finale Staffel, 8 Folgen |
+| 2026-12-25 | The Wanted Man | Passt zu dir | Apple TV, Start 6.1.2027, 8 Folgen |
+| 2026-12-25 | Die Åre-Morde, Staffel 2 | Neue Staffeln | Netflix 27.12. bestätigt (20.12. war falsch) |
+| 2026-12-25 | Frisco King | Neue Staffeln | Start 18.12. jetzt belegt, 8 Folgen wöchentlich |
+| 2026-12-25 | Harry Potter, Staffel 1 | Neue Staffeln | startet 25.12. (HBO Max, hast du nicht) |
+| 2026-12-25 | Criminal (Prime Video) | Überraschung | knapp durchgefallen, nicht aufgenommen |
+| 2026-12-25 | Foundation S4 / Witcher S5 / Reacher S5 | Ausblick | weiter kein Termin |
