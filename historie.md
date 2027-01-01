@@ -94,3 +94,11 @@
 | 2026-12-25 | Harry Potter, Staffel 1 | Neue Staffeln | startet 25.12. (HBO Max, hast du nicht) |
 | 2026-12-25 | Criminal (Prime Video) | Überraschung | knapp durchgefallen, nicht aufgenommen |
 | 2026-12-25 | Foundation S4 / Witcher S5 / Reacher S5 | Ausblick | weiter kein Termin |
+| 2027-01-01 | Ahsoka, Staffel 2 | Passt zu dir | Disney+, 20.01.2027 |
+| 2027-01-01 | The Wanted Man | Passt zu dir | Apple TV, 06.01.; eine Quelle sagt Prime Video (Widerspruch) |
+| 2027-01-01 | Mayor of Kingstown S5 | Passt zu dir | Paramount+, 15.01., erneut erwähnt |
+| 2027-01-01 | Vigil, Staffel 3 | Passt zu dir | arte, online ab 07.01., TV 14./21.01. |
+| 2027-01-01 | Die Gräfin von Monte Christo | Überraschung | Netflix, Start 04.01. unsicher (eine Quelle) |
+| 2027-01-01 | Blue Eye Samurai S2 | Hinweis | Termin widersprüchlich: 18.01. vs. 19.01. |
+| 2027-01-01 | Wednesday S3 / Foundation S4 / Witcher S5 / Tulsa King S5 | Ausblick | weiter kein Termin |
+| 2027-01-01 | Baywatch, Perfekt zusammen?!, Line of Fire | Nachtrag | knapp durchgefallen / hast du nicht, nicht aufgenommen |
